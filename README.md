@@ -68,7 +68,7 @@ npm run build
 
 This project contains a pre-configured `vercel.json` file for Vite single-page application routing redirection.
 
-When deploying to Vercel:
-1.  **Framework Preset**: Select `Vite`.
+When deploying to Vercel, it works out-of-the-box with **zero-configuration**:
+1.  **Framework Preset**: Vite (detected automatically).
 2.  **Build Command**: `npm run build`
-3.  **Output Directory**: Override from `dist` to **`dist/public`** (due to our custom Vite bundle destination).
+3.  **Output Directory**: `dist` (default).
